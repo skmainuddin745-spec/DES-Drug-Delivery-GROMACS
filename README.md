@@ -1,5 +1,7 @@
 # Deep Eutectic Solvent (DES) Drug Delivery System  -  GROMACS Molecular Dynamics
 
+[![Watch DES MD Simulation Short](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20Watch%20DES%20MD%20Simulation%20Short-YouTube%20HD-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/wAvwDCGNGTo)
+
 > **Full atomistic molecular dynamics simulation of a multi-component Deep Eutectic Solvent (DES) loaded with Ibuprofen (IBU) and Acetaminophen (ACE), modelling transdermal drug delivery from a DES vehicle.**
 
 ---

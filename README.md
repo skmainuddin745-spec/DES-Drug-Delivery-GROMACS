@@ -181,3 +181,11 @@ gmx rdf -f md.xtc -s md.tpr -n index.ndx -ref GROUP1 -sel GROUP2 -o rdf.xvg
 ---
 
 *Molecular Dynamics · GROMACS · Drug Delivery · Deep Eutectic Solvents · Computational Chemistry*
+
+---
+
+<!-- IP-PROTECTION-NOTICE -->
+## 🛡️ Copyright, Licensing & AI/TDM Opt-Out
+
+**© 2026 SK Mainuddin — All Rights Reserved.**  
+This repository is shared strictly for **read-only academic inspection and portfolio evaluation**. Copying, redistribution, commercial use, derivative works, and automated AI/ML training, scraping, or coding-agent replication are **expressly prohibited** without prior written permission (EU DSM Directive Art. 4(3) TDM opt-out enforced via [`LICENSE`](LICENSE), [`ai.txt`](ai.txt), [`robots.txt`](robots.txt), [`.well-known/tdmrep.json`](.well-known/tdmrep.json), and cryptographic SHA-256 authorship provenance in [`NOTICE`](NOTICE)). For collaboration or licensing inquiries, contact `sk.mainuddin745@gmail.com`.

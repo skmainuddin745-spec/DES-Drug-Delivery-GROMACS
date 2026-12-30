@@ -1,0 +1,26 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PROVENANCE NOTICE
+Repository : https://github.com/skmainuddin745-spec/DES-Drug-Delivery-GROMACS
+Author     : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright  : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC : 2026-12-30T14:41:00Z
+Policy     : Restricted Read-Only Academic Inspection | No Copying, Derivatives, Commercial Use, or AI/ML/TDM Ingestion
+
+================================================================================
+SHA-256 FILE PROVENANCE MANIFEST (16 files)
+================================================================================
+790891020013265cb7711eca91bad3140856fc008b7a4346c7eb13c0342dcdac  .gitignore
+f2e89b068cd2bd4b13d9def69c82384e783cc2189479a490f35a8ab0897f35be  ACE.itp
+f13247f366dcc9d953bdb8ab0d763bd01c3c12fb98de3ec0a7463c624f3c4b5b  IBU.itp
+6d86e11bc91b49681e33371258e544c3114eda08b51be002a5327b5975262b5b  MEN.itp
+daf0b51bbc8351d418c3ca9b249d8bbc7ebf931037d6335bb3ae3a5321cc43e9  README.md
+d84a4d5e1ae2dd0886d89b0cd7629fb5db90f86f9084156c71c646c3d833504a  THY.itp
+8e39b05b8f7b0dd5258f8a765013133cabaeb8b9726260551575b0108d006fba  charmm36.itp
+a6109b87b771802c0c3c94cad58b801702c443d3a7a5ed8b8bbd87ef97ac6386  charmm36l.itp
+867b89a479fcffdf0e52f617502db120e750adbfc69b83ef652b36bfcf0256c6  charmm36m.itp
+765e136373697ebcaa2321c89bea8a201846a899388d87919b40746372105376  em.mdp
+22ef18a2d0bdfe233bbc76eb30d725aac86e89dc92b96fd17dc7a25dc53555cd  posre_ACE.itp
+18ba179af3db1b0bd345e0f5b9af045d4a555007db024a749823df9b595e06c4  posre_IBU.itp
+48194dcba03ba25afb2e9ddc5aaff097b62cd85e2075d755575200ea64d101b6  posre_MEN.itp
+4ad5a58e4ef01fc709633599672e5d12b92bab7e8098a1397fe0f8232df90294  posre_THY.itp
+58d1d7302fa365f326f7e90101f3070722b79f621e7161c16d5947adb3a982df  spc216.itp
+a2b6a183fbcee3460fa427413cb1bbc805616ad7f3b3d38d47e96d51850cd604  topol.top
